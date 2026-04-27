@@ -1,0 +1,187 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #2c3e50;
+}
+
+.top {
+    background: white;
+    display: inline-block;
+    padding: 20px 30px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+select, input {
+    padding: 8px 12px;
+    margin: 4px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background: #3498db;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #2980b9;
+}
+
+#theory {
+    background: white;
+    display: inline-block;
+    padding: 14px 24px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    line-height: 1.8;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    max-width: 500px;
+    text-align: left;
+}
+
+#array {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px auto;
+    gap: 10px;
+}
+
+.box {
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    border-radius: 10px;
+    background: #dcdde1;
+    font-weight: bold;
+    font-size: 20px;
+    color: #2c3e50;
+    border: 2px solid #b2bec3;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.box.compare {
+    background: #74b9ff;
+    border-color: #0984e3;
+    color: #023981;
+    transform: translateY(-4px);
+}
+
+.box.swap {
+    background: #fdcb6e;
+    border-color: #e17055;
+    color: #6d3300;
+    transform: translateY(-6px);
+}
+
+.box.sorted {
+    background: #55efc4;
+    border-color: #00b894;
+    color: #00472e;
+}
+
+.box.current {
+    background: #fd79a8;
+    border-color: #e84393;
+    color: #5c0030;
+    transform: translateY(-4px);
+}
+
+.controls {
+    margin: 16px 0;
+}
+
+.controls button {
+    background: #6c5ce7;
+    font-size: 16px;
+    padding: 10px 28px;
+}
+
+.controls button:hover {
+    background: #5541d7;
+}
+
+#stepcount {
+    font-size: 13px;
+    color: #636e72;
+    margin-bottom: 4px;
+}
+
+#explanation {
+    font-size: 17px;
+    font-weight: bold;
+    color: #2d3436;
+    margin: 8px auto;
+    max-width: 600px;
+    min-height: 26px;
+    background: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    display: inline-block;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+#complexity {
+    margin: 16px auto;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    max-width: 900px;
+}
+
+.cbox {
+    background: white;
+    border-radius: 10px;
+    padding: 12px 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    min-width: 150px;
+    max-width: 180px;
+    text-align: left;
+}
+
+.cbox .clabel {
+    font-size: 11px;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 4px;
+}
+
+.cbox .cval {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 6px;
+}
+
+.cbox .cnote {
+    font-size: 12px;
+    color: #777;
+    margin-top: 5px;
+    line-height: 1.5;
+}
